@@ -1,0 +1,4 @@
+/data/.ranks-update.lock
+/data.json.*.tmp
+/data/ranks-data.js.*.tmp
+/site/
