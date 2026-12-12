@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1219">
+  <title>小游戏榜单｜跨平台排名追踪</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="data/ranks-data.js"></script>
+  <script defer src="vendor/echarts.min.js"></script>
+  <script defer src="vendor/xlsx.core.min.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/excel.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./index.html" aria-label="小游戏榜单首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> 小游戏榜单</a>
+      <div class="export">
+        <label class="sr-only" for="exportScope">导出范围</label>
+        <select id="exportScope" aria-label="导出范围">
+          <option value="board">当前榜单</option>
+          <option value="all">当日全部榜单</option>
+        </select>
+        <button class="primary" id="exportBtn" type="button" disabled><span aria-hidden="true">↓</span> 导出 Excel</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="pageTitle">
+      <div>
+        <p class="subtitle">跨平台排名追踪</p>
+        <h1 id="pageTitle">小游戏榜单</h1>
+      </div>
+      <dl class="meta">
+        <div><dt id="currentDateLabel">数据日期</dt><dd id="currentDate">—</dd></div>
+        <div><dt>更新时间（北京时间）</dt><dd><time id="updatedAt">—</time></dd></div>
+      </dl>
+    </section>
+    <p class="status" id="loadStatus" role="status">正在加载榜单数据…</p>
+    <section class="filters" aria-label="榜单与日期筛选">
+      <div class="taxonomy">
+        <div class="filter">
+          <label for="region">平台地区</label>
+          <select id="region">
+            <option value="">全部地区</option>
+            <option value="domestic">国内平台</option>
+            <option value="international">国外平台</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="channel">平台</label>
+          <select id="channel"></select>
+        </div>
+        <div class="filter">
+          <label for="category">分类</label>
+          <select id="category"></select>
+        </div>
+        <div class="filter board-filter">
+          <span id="boardsLabel">榜单</span>
+          <div class="choices" id="boards" role="group" aria-labelledby="boardsLabel"></div>
+          <select id="boardSelect" aria-labelledby="boardsLabel" hidden></select>
+        </div>
+      </div>
+      <div class="calendar">
+        <span id="datesLabel">数据日期</span>
+        <div class="dates" id="dates" role="group" aria-labelledby="datesLabel"></div>
+        <strong id="periodCalendar" hidden></strong>
+      </div>
+    </section>
+    <div class="dashboard">
+      <section class="panel rankings" aria-labelledby="listTitle">
+        <header class="panel-head">
+          <div><h2 id="listTitle">当日排名</h2><p id="listInfo"></p></div>
+          <div class="list-actions">
+            <label class="sr-only" for="rankLimit">展示名次</label>
+            <select id="rankLimit" aria-label="展示名次">
+              <option value="10">前 10 名</option>
+              <option value="25">前 25 名</option>
+              <option value="all">全部名次</option>
+            </select>
+            <a class="source" id="sourceLink" target="_blank" rel="noopener noreferrer" hidden>数据来源 ↗</a>
+          </div>
+        </header>
+        <p id="metricDefinition" class="scope-note" hidden></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">排名</th><th scope="col">游戏</th><th scope="col" id="changeColumn">较前一日</th><th scope="col" id="metricColumn"></th></tr></thead>
+            <tbody id="rankRows"></tbody>
+          </table>
+          <p class="empty" id="rankEmpty" hidden>所选日期暂无已核验的榜单数据。</p>
+        </div>
+      </section>
+      <div class="analysis">
+        <section class="panel" aria-labelledby="trendTitle">
+          <header class="panel-head">
+            <div><h2 id="trendTitle">排名走势</h2><p id="trendRange"></p></div>
+          </header>
+          <div class="trend-controls">
+            <label class="sr-only" for="game">关注游戏</label>
+            <select id="game"></select>
+            <div class="choices" id="range" role="group" aria-label="时间段">
+              <button type="button" data-days="3">近 3 天</button>
+              <button type="button" data-days="5">近 5 天</button>
+              <button id="completeRange" type="button" data-days="7" aria-pressed="true">完整 7 天</button>
+              <button type="button" data-days="custom">自定义</button>
+            </div>
+            <div class="custom" id="customRange" hidden>
+              <label>起始 <input type="date" id="rangeStart"></label>
+              <label>结束 <input type="date" id="rangeEnd"></label>
+            </div>
+          </div>
+          <div class="chart line-chart" id="lineChart" role="img" aria-label="单游戏排名折线图"></div>
+          <p class="detail" id="lineNote"></p>
+        </section>
+        <section class="panel" aria-labelledby="metricCompareTitle">
+          <header class="panel-head">
+            <div><h2 id="metricCompareTitle">指标对比</h2><p id="metricCompareNote"></p></div>
+          </header>
+          <div class="bar-controls choices" id="barMode" role="group" aria-label="对比时间口径">
+            <button type="button" data-mode="day" aria-pressed="true">当日</button>
+            <button type="button" data-mode="avg">区间均值</button>
+          </div>
+          <div class="chart bar-chart" id="barChart" role="img" aria-label="游戏指标条形图"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="shell footer">
+    <span id="sourceNote"></span>
+  </footer>
+</body>
+</html>

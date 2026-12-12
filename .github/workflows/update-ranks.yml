@@ -1,0 +1,111 @@
+name: 更新游戏榜单与发布 Pages
+
+on:
+  push:
+    branches: ['**']
+  schedule:
+    # UTC 05:37 对应北京时间 13:37。
+    - cron: '37 5 * * *'
+  workflow_dispatch:
+    inputs:
+      rank_date:
+        description: 指定榜单日期（YYYY-MM-DD），留空由采集脚本决定
+        type: string
+        required: false
+      deploy_only:
+        description: 只校验并发布仓库中的数据
+        type: boolean
+        default: false
+
+concurrency:
+  group: ranks-pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.commit.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          # 排队期间默认分支可能已更新，读取开始执行时的分支 HEAD。
+          ref: ${{ github.ref }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+
+      - name: 采集与合并榜单
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.deploy_only)
+        env:
+          RANK_DATE: ${{ inputs.rank_date }}
+          RANK_API_URLS: ${{ vars.RANK_API_URLS }}
+        run: |
+          status=0
+          node scripts/collect-ranks.mjs || status=$?
+          if [ "$status" -eq 3 ]; then
+            echo '::warning::部分榜单缺少完整数据，将校验合并后的榜单。'
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
+
+      - name: 校验数据并生成离线快照
+        run: |
+          node scripts/validate-ranks.mjs
+          node scripts/write-browser-data.mjs
+
+      - id: commit
+        name: 提交榜单更新
+        run: |
+          git add -- data.json data/ranks-data.js
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'chore(data): 更新游戏榜单'
+            git push origin "HEAD:$GITHUB_REF"
+          fi
+          revision=$(git rev-parse HEAD)
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+
+      - name: 准备静态站点
+        run: |
+          mkdir -p site/data
+          cp index.html data.json site/
+          cp -R css js vendor site/
+          cp data/ranks-data.js site/data/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: head
+        name: 检查默认分支版本
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREPARED_REVISION: ${{ needs.prepare.outputs.revision }}
+        run: |
+          revision=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/${GITHUB_REF#refs/}" --jq '.object.sha')
+          if [ "$revision" = "$PREPARED_REVISION" ]; then
+            echo 'current=true' >> "$GITHUB_OUTPUT"
+          else
+            echo '::notice::默认分支已有较新的提交，跳过本次产物发布。'
+          fi
+
+      - id: deployment
+        if: steps.head.outputs.current == 'true'
+        uses: actions/deploy-pages@v4
