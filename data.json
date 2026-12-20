@@ -3,12 +3,12 @@
     "version": "1.2.0",
     "sourceNote": "收录 TapTap 中国站归档、Fortnite 官方类型榜，以及 Roblox 与 Steam 固定样本榜。各榜日期以页面标注的时区为准。",
     "rankTimeZone": "UTC",
-    "updatedAt": "2026-12-19T10:59:30.483Z",
+    "updatedAt": "2026-12-20T11:06:38.785Z",
     "dateRange": [
-      "2026-12-12",
-      "2026-12-18"
+      "2026-12-13",
+      "2026-12-19"
     ],
-    "lastRankDate": "2026-12-18"
+    "lastRankDate": "2026-12-19"
   },
   "boards": [
     {
@@ -25,155 +25,6 @@
       "sourceLabel": "Epic 官方榜单",
       "rankMethod": "Epic 对应类型榜 23:00 UTC 官方排名，归档前 20 名。",
       "days": [
-        {
-          "rankDate": "2026-12-12",
-          "sourceUrl": "https://api.fortnite.com/ecosystem/v1/genres/party-mini-games/rankings?at=2026-12-12T23:00:00.000Z&size=20",
-          "sourceMethod": "直接转录 Epic 类型榜 23:00 UTC 官方快照前 20 名。游玩次数读取各岛屿的 UTC 自然日会话开始量。",
-          "snapshotAt": "2026-12-12T23:00:00.000Z",
-          "snapshotSize": 21063,
-          "ranks": [
-            {
-              "rank": 1,
-              "gameId": "7786-0958-2481",
-              "name": "PILLARS",
-              "metricValue": 1761177,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7786-0958-2481/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 2,
-              "gameId": "4578-9693-3418",
-              "name": "PILLARS (DUO)",
-              "metricValue": 412072,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4578-9693-3418/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 3,
-              "gameId": "2713-8007-6156",
-              "name": "PILLARS DUO 2V2",
-              "metricValue": 196476,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2713-8007-6156/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 4,
-              "gameId": "5133-2981-3097",
-              "name": "PILLARS TRIO",
-              "metricValue": 147540,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5133-2981-3097/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 5,
-              "gameId": "4540-2792-0054",
-              "name": "SUPER PILLARS",
-              "metricValue": 173173,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4540-2792-0054/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 6,
-              "gameId": "5991-1334-7948",
-              "name": "🌈 RAINBOW HIDE AND SEEK 🌈",
-              "metricValue": 46558,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5991-1334-7948/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 7,
-              "gameId": "6120-2440-8065",
-              "name": "INFINITE PILLARS SNIPER",
-              "metricValue": 79810,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6120-2440-8065/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 8,
-              "gameId": "1245-9511-3686",
-              "name": "Supermarket Prop Hunt 🛒 Mall",
-              "metricValue": 36694,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/1245-9511-3686/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 9,
-              "gameId": "5581-8600-6431",
-              "name": "GENESIS SQUID GAME",
-              "metricValue": 292991,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5581-8600-6431/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 10,
-              "gameId": "8532-9413-6963",
-              "name": "MINIGAME BOX PVP 📦 100+ Minigames 👑",
-              "metricValue": 76320,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/8532-9413-6963/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 11,
-              "gameId": "4491-6809-0801",
-              "name": "PILLARS TRIO 3V3",
-              "metricValue": 46414,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4491-6809-0801/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 12,
-              "gameId": "9481-9173-5194",
-              "name": "Relentless Battlegrounds",
-              "metricValue": 108859,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9481-9173-5194/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 13,
-              "gameId": "8583-3368-8506",
-              "name": "Minigame Pillars",
-              "metricValue": 73686,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/8583-3368-8506/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 14,
-              "gameId": "4629-0476-6911",
-              "name": "🌈 Gay Pillars 🌈",
-              "metricValue": 34043,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4629-0476-6911/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 15,
-              "gameId": "7159-6279-1617",
-              "name": "TIKTOK PILLARS! 🐭",
-              "metricValue": 26812,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7159-6279-1617/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 16,
-              "gameId": "9774-9427-4668",
-              "name": "GRINCH PROP HUNT",
-              "metricValue": 25665,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9774-9427-4668/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 17,
-              "gameId": "2689-5150-0427",
-              "name": "ENDLESS PILLARS",
-              "metricValue": 20568,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2689-5150-0427/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 18,
-              "gameId": "9353-4374-2762",
-              "name": "INFINITE PILLARS",
-              "metricValue": 36221,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9353-4374-2762/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 19,
-              "gameId": "9964-8675-7813",
-              "name": "Party Minigames 🎉 [Pillars][Fun][Katoo]",
-              "metricValue": 20428,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9964-8675-7813/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 20,
-              "gameId": "9327-0023-8506",
-              "name": "CHAMELEON HIDE AND SEEK",
-              "metricValue": 16679,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9327-0023-8506/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            }
-          ]
-        },
         {
           "rankDate": "2026-12-13",
           "sourceUrl": "https://api.fortnite.com/ecosystem/v1/genres/party-mini-games/rankings?at=2026-12-13T23:00:00.000Z&size=20",
@@ -1067,6 +918,155 @@
               "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9964-8675-7813/metrics/day?from=2026-12-18T00:00:00.000Z&to=2026-12-19T00:00:00.000Z"
             }
           ]
+        },
+        {
+          "rankDate": "2026-12-19",
+          "sourceUrl": "https://api.fortnite.com/ecosystem/v1/genres/party-mini-games/rankings?at=2026-12-19T23:00:00.000Z&size=20",
+          "sourceMethod": "直接转录 Epic 类型榜 23:00 UTC 官方快照前 20 名。游玩次数读取各岛屿的 UTC 自然日会话开始量。",
+          "snapshotAt": "2026-12-19T23:00:00.000Z",
+          "snapshotSize": 21214,
+          "ranks": [
+            {
+              "rank": 1,
+              "gameId": "7786-0958-2481",
+              "name": "PILLARS",
+              "metricValue": 1799341,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7786-0958-2481/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 2,
+              "gameId": "4282-6681-0042",
+              "name": "Meme Pillars (Solo)",
+              "metricValue": 538770,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4282-6681-0042/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 3,
+              "gameId": "4540-2792-0054",
+              "name": "SUPER PILLARS",
+              "metricValue": 144083,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4540-2792-0054/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 4,
+              "gameId": "2713-8007-6156",
+              "name": "PILLARS DUO 2V2",
+              "metricValue": 176475,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2713-8007-6156/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 5,
+              "gameId": "4578-9693-3418",
+              "name": "PILLARS (DUO)",
+              "metricValue": 213781,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4578-9693-3418/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 6,
+              "gameId": "5133-2981-3097",
+              "name": "PILLARS TRIO",
+              "metricValue": 102624,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5133-2981-3097/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 7,
+              "gameId": "8532-9413-6963",
+              "name": "MINIGAME BOX PVP 📦 100+ Minigames 👑",
+              "metricValue": 214734,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/8532-9413-6963/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 8,
+              "gameId": "7159-6279-1617",
+              "name": "TIKTOK PILLARS! 🐭",
+              "metricValue": 24300,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7159-6279-1617/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 9,
+              "gameId": "5991-1334-7948",
+              "name": "🌈 RAINBOW HIDE AND SEEK 🌈",
+              "metricValue": 38521,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5991-1334-7948/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 10,
+              "gameId": "9540-0126-4188",
+              "name": "PILLARS INFINITE",
+              "metricValue": 88641,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9540-0126-4188/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 11,
+              "gameId": "6120-2440-8065",
+              "name": "INFINITE PILLARS SNIPER",
+              "metricValue": 56920,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6120-2440-8065/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 12,
+              "gameId": "1953-2162-5009",
+              "name": "BATTLE ARENA",
+              "metricValue": 320469,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/1953-2162-5009/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 13,
+              "gameId": "9353-4374-2762",
+              "name": "INFINITE PILLARS",
+              "metricValue": 36147,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9353-4374-2762/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 14,
+              "gameId": "4491-6809-0801",
+              "name": "PILLARS TRIO 3V3",
+              "metricValue": 44120,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4491-6809-0801/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 15,
+              "gameId": "7208-5627-0180",
+              "name": "ONE SHOT PILLARS [INFINITE]",
+              "metricValue": 34916,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7208-5627-0180/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 16,
+              "gameId": "9327-0023-8506",
+              "name": "CHAMELEON HIDE AND SEEK",
+              "metricValue": 23832,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9327-0023-8506/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 17,
+              "gameId": "9525-2043-3889",
+              "name": "Drive Thru Prop Hunt 🍟",
+              "metricValue": 6678,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9525-2043-3889/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 18,
+              "gameId": "9886-0074-1759",
+              "name": "AURA PILLARS",
+              "metricValue": 22019,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9886-0074-1759/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 19,
+              "gameId": "1479-7541-7699",
+              "name": "INFINITE SNIPER PILLARS",
+              "metricValue": 10962,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/1479-7541-7699/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 20,
+              "gameId": "9481-9173-5194",
+              "name": "Relentless Battlegrounds",
+              "metricValue": 53866,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9481-9173-5194/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            }
+          ]
         }
       ]
     },
@@ -1084,155 +1084,6 @@
       "sourceLabel": "Epic 官方榜单",
       "rankMethod": "Epic 对应类型榜 23:00 UTC 官方排名，归档前 20 名。",
       "days": [
-        {
-          "rankDate": "2026-12-12",
-          "sourceUrl": "https://api.fortnite.com/ecosystem/v1/genres/simulation-tycoon/rankings?at=2026-12-12T23:00:00.000Z&size=20",
-          "sourceMethod": "直接转录 Epic 类型榜 23:00 UTC 官方快照前 20 名。游玩次数读取各岛屿的 UTC 自然日会话开始量。",
-          "snapshotAt": "2026-12-12T23:00:00.000Z",
-          "snapshotSize": 8377,
-          "ranks": [
-            {
-              "rank": 1,
-              "gameId": "3225-0366-8885",
-              "name": "STEAL THE BRAINROT",
-              "metricValue": 2884286,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3225-0366-8885/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 2,
-              "gameId": "9597-0931-6909",
-              "name": "MONSTER COLLECTION 🎲",
-              "metricValue": 210914,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9597-0931-6909/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 3,
-              "gameId": "7875-7934-3852",
-              "name": "GO UP FOR BRAINROTS",
-              "metricValue": 1666418,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7875-7934-3852/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 4,
-              "gameId": "6780-6631-8503",
-              "name": "Steal a Dumpling",
-              "metricValue": 121403,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6780-6631-8503/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 5,
-              "gameId": "6898-9449-5160",
-              "name": "Steal An Egg",
-              "metricValue": 389627,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6898-9449-5160/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 6,
-              "gameId": "7865-8305-9184",
-              "name": "Star Wars Droid Tycoon",
-              "metricValue": 372524,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7865-8305-9184/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 7,
-              "gameId": "5959-5330-5218",
-              "name": "+1 Heat a Knife",
-              "metricValue": 155531,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5959-5330-5218/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 8,
-              "gameId": "0771-1000-2194",
-              "name": "SNIPE AN ANIMAL",
-              "metricValue": 38918,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0771-1000-2194/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 9,
-              "gameId": "2305-1831-9778",
-              "name": "SNIPE FOR AN ANIMAL",
-              "metricValue": 27272,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2305-1831-9778/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 10,
-              "gameId": "7248-8587-2494",
-              "name": "SOUL LINK",
-              "metricValue": 162401,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7248-8587-2494/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 11,
-              "gameId": "0017-2877-1308",
-              "name": "GROW THE BRAINROT",
-              "metricValue": 211042,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0017-2877-1308/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 12,
-              "gameId": "3347-8458-3151",
-              "name": "THROW FOOD FOR ANIMALS",
-              "metricValue": 57087,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3347-8458-3151/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 13,
-              "gameId": "5357-3788-5935",
-              "name": "BUILD A BRIDGE FOR BRAINROTS [SIMULATOR]",
-              "metricValue": 14372,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5357-3788-5935/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 14,
-              "gameId": "0786-9316-5743",
-              "name": "GRINCH TYCOON [TYCOON]",
-              "metricValue": 97430,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0786-9316-5743/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 15,
-              "gameId": "3379-0707-4811",
-              "name": "MINE FOR BRAINROTS",
-              "metricValue": 3189,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3379-0707-4811/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 16,
-              "gameId": "5580-1238-2267",
-              "name": "STEAL THE OIL TYCOON",
-              "metricValue": 6133,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5580-1238-2267/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 17,
-              "gameId": "5591-6258-8590",
-              "name": "FIX MY PHONE",
-              "metricValue": 142630,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5591-6258-8590/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 18,
-              "gameId": "1777-0145-1780",
-              "name": "CRAZY COASTER TYCOON",
-              "metricValue": 30205,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/1777-0145-1780/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 19,
-              "gameId": "6674-2126-2195",
-              "name": "THROW EGGS INTO SPACE",
-              "metricValue": 10968,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6674-2126-2195/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 20,
-              "gameId": "1433-0990-4114",
-              "name": "+1 TALL TO ESCAPE",
-              "metricValue": 9686,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/1433-0990-4114/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            }
-          ]
-        },
         {
           "rankDate": "2026-12-13",
           "sourceUrl": "https://api.fortnite.com/ecosystem/v1/genres/simulation-tycoon/rankings?at=2026-12-13T23:00:00.000Z&size=20",
@@ -2126,6 +1977,155 @@
               "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6586-8735-3733/metrics/day?from=2026-12-18T00:00:00.000Z&to=2026-12-19T00:00:00.000Z"
             }
           ]
+        },
+        {
+          "rankDate": "2026-12-19",
+          "sourceUrl": "https://api.fortnite.com/ecosystem/v1/genres/simulation-tycoon/rankings?at=2026-12-19T23:00:00.000Z&size=20",
+          "sourceMethod": "直接转录 Epic 类型榜 23:00 UTC 官方快照前 20 名。游玩次数读取各岛屿的 UTC 自然日会话开始量。",
+          "snapshotAt": "2026-12-19T23:00:00.000Z",
+          "snapshotSize": 8778,
+          "ranks": [
+            {
+              "rank": 1,
+              "gameId": "3225-0366-8885",
+              "name": "STEAL THE BRAINROT",
+              "metricValue": 3292076,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3225-0366-8885/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 2,
+              "gameId": "7875-7934-3852",
+              "name": "GO UP FOR BRAINROTS",
+              "metricValue": 1749080,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7875-7934-3852/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 3,
+              "gameId": "8044-2706-4415",
+              "name": "+1 KEYBOARD SLIDE[ADVENTURE]",
+              "metricValue": 190306,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/8044-2706-4415/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 4,
+              "gameId": "9597-0931-6909",
+              "name": "MONSTER COLLECTION 🎲",
+              "metricValue": 195998,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9597-0931-6909/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 5,
+              "gameId": "6898-9449-5160",
+              "name": "Steal An Egg",
+              "metricValue": 394768,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6898-9449-5160/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 6,
+              "gameId": "7865-8305-9184",
+              "name": "Star Wars Droid Tycoon",
+              "metricValue": 377817,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7865-8305-9184/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 7,
+              "gameId": "0964-0810-4379",
+              "name": "SNIPE FOR ANIMALS",
+              "metricValue": 138054,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0964-0810-4379/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 8,
+              "gameId": "2279-7812-7638",
+              "name": "🎯 TRICK SHOT FOR ANIMALS 🦁",
+              "metricValue": 110468,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2279-7812-7638/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 9,
+              "gameId": "0017-2877-1308",
+              "name": "GROW THE BRAINROT",
+              "metricValue": 222326,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0017-2877-1308/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 10,
+              "gameId": "5102-4752-9561",
+              "name": "STEAL A PHONE EGG",
+              "metricValue": 66650,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5102-4752-9561/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 11,
+              "gameId": "8695-9788-4305",
+              "name": "+1 ESCAPE THE CAGE ADVENTURE",
+              "metricValue": 19916,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/8695-9788-4305/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 12,
+              "gameId": "0337-2763-6635",
+              "name": "Fish for secret Pets",
+              "metricValue": 72628,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0337-2763-6635/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 13,
+              "gameId": "3347-8458-3151",
+              "name": "THROW FOOD FOR ANIMALS",
+              "metricValue": 31234,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3347-8458-3151/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 14,
+              "gameId": "7248-8587-2494",
+              "name": "SOUL LINK",
+              "metricValue": 322486,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7248-8587-2494/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 15,
+              "gameId": "2548-8124-5378",
+              "name": "JOIN THE BRAINROT",
+              "metricValue": 62502,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2548-8124-5378/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 16,
+              "gameId": "6586-8735-3733",
+              "name": "Infinity Tower Tycoon",
+              "metricValue": 27975,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6586-8735-3733/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 17,
+              "gameId": "5959-5330-5218",
+              "name": "+1 Heat a Knife",
+              "metricValue": 29373,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5959-5330-5218/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 18,
+              "gameId": "5655-2869-7519",
+              "name": "SQUID GAME TYCOON",
+              "metricValue": 37344,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5655-2869-7519/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 19,
+              "gameId": "6980-2761-9936",
+              "name": "Fight The Brainrot",
+              "metricValue": 169802,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6980-2761-9936/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 20,
+              "gameId": "0622-2295-7905",
+              "name": "BE A BARBER ✂️",
+              "metricValue": 10122,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0622-2295-7905/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            }
+          ]
         }
       ]
     },
@@ -2143,155 +2143,6 @@
       "sourceLabel": "Epic 官方榜单",
       "rankMethod": "Epic 对应类型榜 23:00 UTC 官方排名，归档前 20 名。",
       "days": [
-        {
-          "rankDate": "2026-12-12",
-          "sourceUrl": "https://api.fortnite.com/ecosystem/v1/genres/horror/rankings?at=2026-12-12T23:00:00.000Z&size=20",
-          "sourceMethod": "直接转录 Epic 类型榜 23:00 UTC 官方快照前 20 名。游玩次数读取各岛屿的 UTC 自然日会话开始量。",
-          "snapshotAt": "2026-12-12T23:00:00.000Z",
-          "snapshotSize": 7447,
-          "ranks": [
-            {
-              "rank": 1,
-              "gameId": "5253-8468-3364",
-              "name": "Murder Mystery",
-              "metricValue": 418340,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5253-8468-3364/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 2,
-              "gameId": "2745-6231-2961",
-              "name": "One Block [HORROR]",
-              "metricValue": 111308,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2745-6231-2961/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 3,
-              "gameId": "2081-1655-4296",
-              "name": "GILLA [HORROR]",
-              "metricValue": 132300,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2081-1655-4296/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 4,
-              "gameId": "4937-5433-7568",
-              "name": "GRINCH 2 [HORROR]",
-              "metricValue": 129264,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4937-5433-7568/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 5,
-              "gameId": "3603-1760-4105",
-              "name": "[HORROR] PICK A DOOR",
-              "metricValue": 249870,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3603-1760-4105/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 6,
-              "gameId": "7741-7841-9490",
-              "name": "GRILLA [HORROR]",
-              "metricValue": 189393,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7741-7841-9490/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 7,
-              "gameId": "7332-0595-8943",
-              "name": "Horror stories [the Hob]",
-              "metricValue": 41599,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7332-0595-8943/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 8,
-              "gameId": "2522-4269-4932",
-              "name": "SCREAM AND RUN [HORROR] [JUPITER]",
-              "metricValue": 53470,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2522-4269-4932/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 9,
-              "gameId": "6431-9973-3057",
-              "name": "DREAM.EXE [HORROR]",
-              "metricValue": 99439,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6431-9973-3057/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 10,
-              "gameId": "6386-2237-2556",
-              "name": "HIDE OR DIE [HORROR]",
-              "metricValue": 54654,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6386-2237-2556/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 11,
-              "gameId": "6110-2563-2086",
-              "name": "GRINCH [HORROR GAME]",
-              "metricValue": 19118,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6110-2563-2086/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 12,
-              "gameId": "0126-9743-9208",
-              "name": "SANTA [HORROR]",
-              "metricValue": 11884,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0126-9743-9208/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 13,
-              "gameId": "0527-3240-8183",
-              "name": "2011 JUPITER INCIDENT",
-              "metricValue": 34851,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0527-3240-8183/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 14,
-              "gameId": "2401-7753-3713",
-              "name": "GORILLA [HIDE OR DIE]",
-              "metricValue": 35548,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2401-7753-3713/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 15,
-              "gameId": "5132-6594-2771",
-              "name": "CLIMB SCARY TOWER",
-              "metricValue": 18637,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5132-6594-2771/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 16,
-              "gameId": "3318-8880-5418",
-              "name": "LAST TRAIN 終電【HORROR】",
-              "metricValue": 10346,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3318-8880-5418/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 17,
-              "gameId": "5222-4434-7581",
-              "name": "PRIMAL ISLAND [HORROR]",
-              "metricValue": 9267,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5222-4434-7581/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 18,
-              "gameId": "5382-8693-1539",
-              "name": "FNAF - Night Shift Survival",
-              "metricValue": 11860,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5382-8693-1539/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 19,
-              "gameId": "3404-7672-5291",
-              "name": "DOLLHOUSE [HORROR]",
-              "metricValue": 8442,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3404-7672-5291/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            },
-            {
-              "rank": 20,
-              "gameId": "4196-4651-3194",
-              "name": "Your Girlfriend 🔪",
-              "metricValue": 5187,
-              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4196-4651-3194/metrics/day?from=2026-12-12T00:00:00.000Z&to=2026-12-13T00:00:00.000Z"
-            }
-          ]
-        },
         {
           "rankDate": "2026-12-13",
           "sourceUrl": "https://api.fortnite.com/ecosystem/v1/genres/horror/rankings?at=2026-12-13T23:00:00.000Z&size=20",
@@ -3185,6 +3036,155 @@
               "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9584-0626-1868/metrics/day?from=2026-12-18T00:00:00.000Z&to=2026-12-19T00:00:00.000Z"
             }
           ]
+        },
+        {
+          "rankDate": "2026-12-19",
+          "sourceUrl": "https://api.fortnite.com/ecosystem/v1/genres/horror/rankings?at=2026-12-19T23:00:00.000Z&size=20",
+          "sourceMethod": "直接转录 Epic 类型榜 23:00 UTC 官方快照前 20 名。游玩次数读取各岛屿的 UTC 自然日会话开始量。",
+          "snapshotAt": "2026-12-19T23:00:00.000Z",
+          "snapshotSize": 7537,
+          "ranks": [
+            {
+              "rank": 1,
+              "gameId": "5253-8468-3364",
+              "name": "Murder Mystery",
+              "metricValue": 417195,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5253-8468-3364/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 2,
+              "gameId": "3998-4801-0979",
+              "name": "GRINCH [HORROR]",
+              "metricValue": 127236,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3998-4801-0979/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 3,
+              "gameId": "6386-2237-2556",
+              "name": "HIDE OR DIE [HORROR]",
+              "metricValue": 51119,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6386-2237-2556/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 4,
+              "gameId": "2081-1655-4296",
+              "name": "GILLA [HORROR]",
+              "metricValue": 77841,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2081-1655-4296/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 5,
+              "gameId": "7741-7841-9490",
+              "name": "GRILLA [HORROR]",
+              "metricValue": 133091,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7741-7841-9490/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 6,
+              "gameId": "8574-6630-6488",
+              "name": "DON'T SLIP INTO THE POOLROOMS [HORROR]",
+              "metricValue": 44388,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/8574-6630-6488/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 7,
+              "gameId": "7332-0595-8943",
+              "name": "Horror stories [the Hob]",
+              "metricValue": 59458,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7332-0595-8943/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 8,
+              "gameId": "9224-8257-5170",
+              "name": "LAST SHIFT [HORROR]",
+              "metricValue": 10820,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9224-8257-5170/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 9,
+              "gameId": "3404-7672-5291",
+              "name": "DOLLHOUSE [HORROR]",
+              "metricValue": 16300,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3404-7672-5291/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 10,
+              "gameId": "2522-4269-4932",
+              "name": "SCREAM AND RUN [HORROR] [JUPITER]",
+              "metricValue": 37560,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/2522-4269-4932/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 11,
+              "gameId": "3603-1760-4105",
+              "name": "[HORROR] PICK A DOOR",
+              "metricValue": 22763,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/3603-1760-4105/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 12,
+              "gameId": "4937-5433-7568",
+              "name": "GRINCH 2 [HORROR]",
+              "metricValue": 11101,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/4937-5433-7568/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 13,
+              "gameId": "5382-8693-1539",
+              "name": "FNAF - Night Shift Survival",
+              "metricValue": 18960,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/5382-8693-1539/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 14,
+              "gameId": "0487-9801-6989",
+              "name": "RUN AND SCREAM [HORROR]",
+              "metricValue": 8785,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0487-9801-6989/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 15,
+              "gameId": "6065-8788-5673",
+              "name": "DON'T SLIP [HORROR]",
+              "metricValue": 27870,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/6065-8788-5673/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 16,
+              "gameId": "8907-5647-5747",
+              "name": "SKI RESORT [HORROR]",
+              "metricValue": 12876,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/8907-5647-5747/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 17,
+              "gameId": "8217-7835-0119",
+              "name": "SUNNY SAYS [SUZY HORROR]",
+              "metricValue": 2010,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/8217-7835-0119/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 18,
+              "gameId": "7234-4422-4656",
+              "name": "AISLES OF THE LOCUST [HORROR]",
+              "metricValue": 8151,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/7234-4422-4656/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 19,
+              "gameId": "0126-9743-9208",
+              "name": "SANTA [HORROR]",
+              "metricValue": 13811,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/0126-9743-9208/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            },
+            {
+              "rank": 20,
+              "gameId": "9584-0626-1868",
+              "name": "SCARY SHAWARMA KIOSK [HORROR]",
+              "metricValue": 11734,
+              "metricSourceUrl": "https://api.fortnite.com/ecosystem/v1/islands/9584-0626-1868/metrics/day?from=2026-12-19T00:00:00.000Z&to=2026-12-20T00:00:00.000Z"
+            }
+          ]
         }
       ]
     },
@@ -3199,125 +3199,6 @@
       "metricUnit": "次",
       "metricDefinition": "固定样本内，以相邻 UTC 00:00 的累计访问计数差排序。访问包含重复游玩。",
       "days": [
-        {
-          "rankDate": "2026-12-12",
-          "sourceUrl": "https://www.rolimons.com/games",
-          "sourceMethod": "从 Rolimon’s 公开游戏历史取相邻 UTC 00:00 的 Roblox 累计访问量，两者作差后在固定样本内排序。",
-          "ranks": [
-            {
-              "rank": 1,
-              "name": "Steal An Egg",
-              "gameId": "107778070777162",
-              "metricValue": 100989549,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/107778070777162"
-            },
-            {
-              "rank": 2,
-              "name": "Brookhaven 🏡RP",
-              "gameId": "4924922222",
-              "metricValue": 44342912,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/4924922222"
-            },
-            {
-              "rank": 3,
-              "name": "Blox Fruits",
-              "gameId": "2753915549",
-              "metricValue": 27207181,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/2753915549"
-            },
-            {
-              "rank": 4,
-              "name": "RIVALS",
-              "gameId": "17625359962",
-              "metricValue": 27148991,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/17625359962"
-            },
-            {
-              "rank": 5,
-              "name": "99 Nights in the Forest 🔦",
-              "gameId": "79546208627805",
-              "metricValue": 26659948,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/79546208627805"
-            },
-            {
-              "rank": 6,
-              "name": "Murder Mystery 2",
-              "gameId": "142823291",
-              "metricValue": 26303537,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/142823291"
-            },
-            {
-              "rank": 7,
-              "name": "🌻 Dandy's World [1.0]",
-              "gameId": "16116270224",
-              "metricValue": 25327622,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/16116270224"
-            },
-            {
-              "rank": 8,
-              "name": "[DAY 10 🎁] Adopt Me!",
-              "gameId": "920587237",
-              "metricValue": 23973222,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/920587237"
-            },
-            {
-              "rank": 9,
-              "name": "Steal a Brainrot",
-              "gameId": "109983668079237",
-              "metricValue": 21907901,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/109983668079237"
-            },
-            {
-              "rank": 10,
-              "name": "[🎄XMAS] Toilet Tower Defense",
-              "gameId": "13775256536",
-              "metricValue": 14222476,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/13775256536"
-            },
-            {
-              "rank": 11,
-              "name": "Jujutsu Shenanigans",
-              "gameId": "9391468976",
-              "metricValue": 11886752,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/9391468976"
-            },
-            {
-              "rank": 12,
-              "name": "Fisch ❄️ [NORTHSTAR CRASH]",
-              "gameId": "16732694052",
-              "metricValue": 10854509,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/16732694052"
-            },
-            {
-              "rank": 13,
-              "name": "Throw Food For Animals",
-              "gameId": "120219252362013",
-              "metricValue": 7529759,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/120219252362013"
-            },
-            {
-              "rank": 14,
-              "name": "[☁️UPD] Fish It! 🐟",
-              "gameId": "121864768012064",
-              "metricValue": 1597366,
-              "observationCount": 2,
-              "sourceUrl": "https://www.rolimons.com/game/121864768012064"
-            }
-          ]
-        },
         {
           "rankDate": "2026-12-13",
           "sourceUrl": "https://www.rolimons.com/games",
@@ -4031,6 +3912,125 @@
               "sourceUrl": "https://www.rolimons.com/game/121864768012064"
             }
           ]
+        },
+        {
+          "rankDate": "2026-12-19",
+          "sourceUrl": "https://www.rolimons.com/games",
+          "sourceMethod": "从 Rolimon’s 公开游戏历史取相邻 UTC 00:00 的 Roblox 累计访问量，两者作差后在固定样本内排序。",
+          "ranks": [
+            {
+              "rank": 1,
+              "name": "Steal An Egg",
+              "gameId": "107778070777162",
+              "metricValue": 92913606,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/107778070777162"
+            },
+            {
+              "rank": 2,
+              "name": "Brookhaven 🏡RP",
+              "gameId": "4924922222",
+              "metricValue": 40574131,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/4924922222"
+            },
+            {
+              "rank": 3,
+              "name": "Murder Mystery 2",
+              "gameId": "142823291",
+              "metricValue": 34720436,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/142823291"
+            },
+            {
+              "rank": 4,
+              "name": "RIVALS",
+              "gameId": "17625359962",
+              "metricValue": 27372700,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/17625359962"
+            },
+            {
+              "rank": 5,
+              "name": "Blox Fruits",
+              "gameId": "2753915549",
+              "metricValue": 27128406,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/2753915549"
+            },
+            {
+              "rank": 6,
+              "name": "Steal a Brainrot",
+              "gameId": "109983668079237",
+              "metricValue": 24559683,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/109983668079237"
+            },
+            {
+              "rank": 7,
+              "name": "99 Nights in the Forest 🔦",
+              "gameId": "79546208627805",
+              "metricValue": 21982832,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/79546208627805"
+            },
+            {
+              "rank": 8,
+              "name": "🌻 Dandy's World [1.0]",
+              "gameId": "16116270224",
+              "metricValue": 17099069,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/16116270224"
+            },
+            {
+              "rank": 9,
+              "name": "[DAY 10 🎁] Adopt Me!",
+              "gameId": "920587237",
+              "metricValue": 16339619,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/920587237"
+            },
+            {
+              "rank": 10,
+              "name": "Jujutsu Shenanigans",
+              "gameId": "9391468976",
+              "metricValue": 10991457,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/9391468976"
+            },
+            {
+              "rank": 11,
+              "name": "Fisch ❄️ [NORTHSTAR CRASH]",
+              "gameId": "16732694052",
+              "metricValue": 10807384,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/16732694052"
+            },
+            {
+              "rank": 12,
+              "name": "[🎄XMAS] Toilet Tower Defense",
+              "gameId": "13775256536",
+              "metricValue": 7301954,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/13775256536"
+            },
+            {
+              "rank": 13,
+              "name": "Throw Food For Animals",
+              "gameId": "120219252362013",
+              "metricValue": 4264877,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/120219252362013"
+            },
+            {
+              "rank": 14,
+              "name": "[☁️UPD] Fish It! 🐟",
+              "gameId": "121864768012064",
+              "metricValue": 1574724,
+              "observationCount": 2,
+              "sourceUrl": "https://www.rolimons.com/game/121864768012064"
+            }
+          ]
         }
       ]
     },
@@ -4045,125 +4045,6 @@
       "metricUnit": "人",
       "metricDefinition": "固定样本内，取 UTC 自然日 24 个整点的同时在线人数最大值。",
       "days": [
-        {
-          "rankDate": "2026-12-12",
-          "sourceUrl": "https://www.rolimons.com/games",
-          "sourceMethod": "从 Rolimon’s 公开游戏历史取 UTC 当日 24 个整点的 Roblox 同时在线人数，取最大值后在固定样本内排序。",
-          "ranks": [
-            {
-              "rank": 1,
-              "name": "Steal An Egg",
-              "gameId": "107778070777162",
-              "metricValue": 3951262,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/107778070777162"
-            },
-            {
-              "rank": 2,
-              "name": "[DAY 10 🎁] Adopt Me!",
-              "gameId": "920587237",
-              "metricValue": 982167,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/920587237"
-            },
-            {
-              "rank": 3,
-              "name": "Steal a Brainrot",
-              "gameId": "109983668079237",
-              "metricValue": 798374,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/109983668079237"
-            },
-            {
-              "rank": 4,
-              "name": "99 Nights in the Forest 🔦",
-              "gameId": "79546208627805",
-              "metricValue": 762404,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/79546208627805"
-            },
-            {
-              "rank": 5,
-              "name": "Fisch ❄️ [NORTHSTAR CRASH]",
-              "gameId": "16732694052",
-              "metricValue": 749203,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/16732694052"
-            },
-            {
-              "rank": 6,
-              "name": "Brookhaven 🏡RP",
-              "gameId": "4924922222",
-              "metricValue": 690994,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/4924922222"
-            },
-            {
-              "rank": 7,
-              "name": "Blox Fruits",
-              "gameId": "2753915549",
-              "metricValue": 475491,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/2753915549"
-            },
-            {
-              "rank": 8,
-              "name": "Throw Food For Animals",
-              "gameId": "120219252362013",
-              "metricValue": 345674,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/120219252362013"
-            },
-            {
-              "rank": 9,
-              "name": "🌻 Dandy's World [1.0]",
-              "gameId": "16116270224",
-              "metricValue": 343718,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/16116270224"
-            },
-            {
-              "rank": 10,
-              "name": "RIVALS",
-              "gameId": "17625359962",
-              "metricValue": 313892,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/17625359962"
-            },
-            {
-              "rank": 11,
-              "name": "Murder Mystery 2",
-              "gameId": "142823291",
-              "metricValue": 237013,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/142823291"
-            },
-            {
-              "rank": 12,
-              "name": "Jujutsu Shenanigans",
-              "gameId": "9391468976",
-              "metricValue": 182232,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/9391468976"
-            },
-            {
-              "rank": 13,
-              "name": "[🎄XMAS] Toilet Tower Defense",
-              "gameId": "13775256536",
-              "metricValue": 168539,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/13775256536"
-            },
-            {
-              "rank": 14,
-              "name": "[☁️UPD] Fish It! 🐟",
-              "gameId": "121864768012064",
-              "metricValue": 106195,
-              "observationCount": 24,
-              "sourceUrl": "https://www.rolimons.com/game/121864768012064"
-            }
-          ]
-        },
         {
           "rankDate": "2026-12-13",
           "sourceUrl": "https://www.rolimons.com/games",
@@ -4877,6 +4758,125 @@
               "sourceUrl": "https://www.rolimons.com/game/120219252362013"
             }
           ]
+        },
+        {
+          "rankDate": "2026-12-19",
+          "sourceUrl": "https://www.rolimons.com/games",
+          "sourceMethod": "从 Rolimon’s 公开游戏历史取 UTC 当日 24 个整点的 Roblox 同时在线人数，取最大值后在固定样本内排序。",
+          "ranks": [
+            {
+              "rank": 1,
+              "name": "Steal An Egg",
+              "gameId": "107778070777162",
+              "metricValue": 3883349,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/107778070777162"
+            },
+            {
+              "rank": 2,
+              "name": "Steal a Brainrot",
+              "gameId": "109983668079237",
+              "metricValue": 743408,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/109983668079237"
+            },
+            {
+              "rank": 3,
+              "name": "Fisch ❄️ [NORTHSTAR CRASH]",
+              "gameId": "16732694052",
+              "metricValue": 674920,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/16732694052"
+            },
+            {
+              "rank": 4,
+              "name": "[DAY 10 🎁] Adopt Me!",
+              "gameId": "920587237",
+              "metricValue": 652003,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/920587237"
+            },
+            {
+              "rank": 5,
+              "name": "Brookhaven 🏡RP",
+              "gameId": "4924922222",
+              "metricValue": 621967,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/4924922222"
+            },
+            {
+              "rank": 6,
+              "name": "Murder Mystery 2",
+              "gameId": "142823291",
+              "metricValue": 500885,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/142823291"
+            },
+            {
+              "rank": 7,
+              "name": "99 Nights in the Forest 🔦",
+              "gameId": "79546208627805",
+              "metricValue": 480943,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/79546208627805"
+            },
+            {
+              "rank": 8,
+              "name": "Blox Fruits",
+              "gameId": "2753915549",
+              "metricValue": 456126,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/2753915549"
+            },
+            {
+              "rank": 9,
+              "name": "RIVALS",
+              "gameId": "17625359962",
+              "metricValue": 282431,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/17625359962"
+            },
+            {
+              "rank": 10,
+              "name": "🌻 Dandy's World [1.0]",
+              "gameId": "16116270224",
+              "metricValue": 209595,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/16116270224"
+            },
+            {
+              "rank": 11,
+              "name": "Throw Food For Animals",
+              "gameId": "120219252362013",
+              "metricValue": 153774,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/120219252362013"
+            },
+            {
+              "rank": 12,
+              "name": "Jujutsu Shenanigans",
+              "gameId": "9391468976",
+              "metricValue": 137558,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/9391468976"
+            },
+            {
+              "rank": 13,
+              "name": "[☁️UPD] Fish It! 🐟",
+              "gameId": "121864768012064",
+              "metricValue": 89745,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/121864768012064"
+            },
+            {
+              "rank": 14,
+              "name": "[🎄XMAS] Toilet Tower Defense",
+              "gameId": "13775256536",
+              "metricValue": 79756,
+              "observationCount": 24,
+              "sourceUrl": "https://www.rolimons.com/game/13775256536"
+            }
+          ]
         }
       ]
     },
@@ -4890,220 +4890,6 @@
       "metricName": "日峰值同时在线",
       "metricUnit": "人",
       "days": [
-        {
-          "rankDate": "2026-12-12",
-          "sourceUrl": "https://steamcharts.com/top",
-          "sourceMethod": "读取各游戏 Steam Charts 图表 JSON，取 UTC 当日 24 次观测的最大值，在固定样本内排序。",
-          "ranks": [
-            {
-              "rank": 1,
-              "name": "Counter-Strike 2",
-              "gameId": "730",
-              "playersOnline": 1354113,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/730/chart-data.json",
-              "prevRank": 1
-            },
-            {
-              "rank": 2,
-              "name": "Dota 2",
-              "gameId": "570",
-              "playersOnline": 941690,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/570/chart-data.json",
-              "prevRank": 2
-            },
-            {
-              "rank": 3,
-              "name": "PUBG: BATTLEGROUNDS",
-              "gameId": "578080",
-              "playersOnline": 868702,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/578080/chart-data.json",
-              "prevRank": 3
-            },
-            {
-              "rank": 4,
-              "name": "Apex Legends™",
-              "gameId": "1172470",
-              "playersOnline": 223681,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1172470/chart-data.json",
-              "prevRank": 5
-            },
-            {
-              "rank": 5,
-              "name": "Bongo Cat",
-              "gameId": "3419430",
-              "playersOnline": 220932,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/3419430/chart-data.json",
-              "prevRank": 4
-            },
-            {
-              "rank": 6,
-              "name": "Rust",
-              "gameId": "252490",
-              "playersOnline": 132578,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/252490/chart-data.json",
-              "prevRank": 6
-            },
-            {
-              "rank": 7,
-              "name": "Slay the Spire 2",
-              "gameId": "2868840",
-              "playersOnline": 127406,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/2868840/chart-data.json",
-              "prevRank": 7
-            },
-            {
-              "rank": 8,
-              "name": "Team Fortress 2",
-              "gameId": "440",
-              "playersOnline": 121663,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/440/chart-data.json",
-              "prevRank": 8
-            },
-            {
-              "rank": 9,
-              "name": "Grand Theft Auto V Enhanced",
-              "gameId": "3240220",
-              "playersOnline": 116794,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/3240220/chart-data.json",
-              "prevRank": 10
-            },
-            {
-              "rank": 10,
-              "name": "Warframe",
-              "gameId": "230410",
-              "playersOnline": 111886,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/230410/chart-data.json",
-              "prevRank": 9
-            },
-            {
-              "rank": 11,
-              "name": "Delta Force",
-              "gameId": "2507950",
-              "playersOnline": 98577,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/2507950/chart-data.json",
-              "prevRank": 11
-            },
-            {
-              "rank": 12,
-              "name": "War Thunder",
-              "gameId": "236390",
-              "playersOnline": 94587,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/236390/chart-data.json",
-              "prevRank": 13
-            },
-            {
-              "rank": 13,
-              "name": "Call of Duty®",
-              "gameId": "1938090",
-              "playersOnline": 89474,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1938090/chart-data.json",
-              "prevRank": 14
-            },
-            {
-              "rank": 14,
-              "name": "Grand Theft Auto V Legacy",
-              "gameId": "271590",
-              "playersOnline": 82699,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/271590/chart-data.json",
-              "prevRank": 15
-            },
-            {
-              "rank": 15,
-              "name": "Red Dead Redemption 2",
-              "gameId": "1174180",
-              "playersOnline": 82158,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1174180/chart-data.json",
-              "prevRank": 16
-            },
-            {
-              "rank": 16,
-              "name": "Cyberpunk 2077",
-              "gameId": "1091500",
-              "playersOnline": 80459,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1091500/chart-data.json",
-              "prevRank": 18
-            },
-            {
-              "rank": 17,
-              "name": "Stardew Valley",
-              "gameId": "413150",
-              "playersOnline": 77100,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/413150/chart-data.json",
-              "prevRank": 20
-            },
-            {
-              "rank": 18,
-              "name": "Phantom Blade Zero",
-              "gameId": "4115450",
-              "playersOnline": 75740,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/4115450/chart-data.json",
-              "prevRank": 17
-            },
-            {
-              "rank": 19,
-              "name": "Limbus Company",
-              "gameId": "1973530",
-              "playersOnline": 73213,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1973530/chart-data.json",
-              "prevRank": 12
-            },
-            {
-              "rank": 20,
-              "name": "Dead by Daylight",
-              "gameId": "381210",
-              "playersOnline": 62936,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/381210/chart-data.json",
-              "prevRank": 22
-            },
-            {
-              "rank": 21,
-              "name": "Overwatch®",
-              "gameId": "2357570",
-              "playersOnline": 60404,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/2357570/chart-data.json",
-              "prevRank": 21
-            },
-            {
-              "rank": 22,
-              "name": "NARAKA: BLADEPOINT",
-              "gameId": "1203220",
-              "playersOnline": 57764,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1203220/chart-data.json",
-              "prevRank": 23
-            },
-            {
-              "rank": 23,
-              "name": "TBH: Task Bar Hero",
-              "gameId": "3678970",
-              "playersOnline": 55470,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/3678970/chart-data.json",
-              "prevRank": 19
-            }
-          ]
-        },
         {
           "rankDate": "2026-12-13",
           "sourceUrl": "https://steamcharts.com/top",
@@ -6387,6 +6173,220 @@
               "prevRank": 22
             }
           ]
+        },
+        {
+          "rankDate": "2026-12-19",
+          "sourceUrl": "https://steamcharts.com/top",
+          "sourceMethod": "读取各游戏 Steam Charts 图表 JSON，取 UTC 当日 24 次观测的最大值，在固定样本内排序。",
+          "ranks": [
+            {
+              "rank": 1,
+              "name": "Counter-Strike 2",
+              "gameId": "730",
+              "playersOnline": 1320202,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/730/chart-data.json",
+              "prevRank": 1
+            },
+            {
+              "rank": 2,
+              "name": "Dota 2",
+              "gameId": "570",
+              "playersOnline": 866950,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/570/chart-data.json",
+              "prevRank": 3
+            },
+            {
+              "rank": 3,
+              "name": "PUBG: BATTLEGROUNDS",
+              "gameId": "578080",
+              "playersOnline": 826058,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/578080/chart-data.json",
+              "prevRank": 2
+            },
+            {
+              "rank": 4,
+              "name": "Bongo Cat",
+              "gameId": "3419430",
+              "playersOnline": 212845,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/3419430/chart-data.json",
+              "prevRank": 4
+            },
+            {
+              "rank": 5,
+              "name": "Apex Legends™",
+              "gameId": "1172470",
+              "playersOnline": 207703,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1172470/chart-data.json",
+              "prevRank": 5
+            },
+            {
+              "rank": 6,
+              "name": "Rust",
+              "gameId": "252490",
+              "playersOnline": 135561,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/252490/chart-data.json",
+              "prevRank": 6
+            },
+            {
+              "rank": 7,
+              "name": "Team Fortress 2",
+              "gameId": "440",
+              "playersOnline": 122395,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/440/chart-data.json",
+              "prevRank": 7
+            },
+            {
+              "rank": 8,
+              "name": "Slay the Spire 2",
+              "gameId": "2868840",
+              "playersOnline": 122382,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/2868840/chart-data.json",
+              "prevRank": 8
+            },
+            {
+              "rank": 9,
+              "name": "War Thunder",
+              "gameId": "236390",
+              "playersOnline": 117136,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/236390/chart-data.json",
+              "prevRank": 9
+            },
+            {
+              "rank": 10,
+              "name": "Grand Theft Auto V Enhanced",
+              "gameId": "3240220",
+              "playersOnline": 106554,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/3240220/chart-data.json",
+              "prevRank": 10
+            },
+            {
+              "rank": 11,
+              "name": "Stardew Valley",
+              "gameId": "413150",
+              "playersOnline": 105646,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/413150/chart-data.json",
+              "prevRank": 11
+            },
+            {
+              "rank": 12,
+              "name": "Warframe",
+              "gameId": "230410",
+              "playersOnline": 91727,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/230410/chart-data.json",
+              "prevRank": 13
+            },
+            {
+              "rank": 13,
+              "name": "Delta Force",
+              "gameId": "2507950",
+              "playersOnline": 90913,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/2507950/chart-data.json",
+              "prevRank": 12
+            },
+            {
+              "rank": 14,
+              "name": "Call of Duty®",
+              "gameId": "1938090",
+              "playersOnline": 90786,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1938090/chart-data.json",
+              "prevRank": 14
+            },
+            {
+              "rank": 15,
+              "name": "Grand Theft Auto V Legacy",
+              "gameId": "271590",
+              "playersOnline": 75611,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/271590/chart-data.json",
+              "prevRank": 15
+            },
+            {
+              "rank": 16,
+              "name": "Red Dead Redemption 2",
+              "gameId": "1174180",
+              "playersOnline": 69584,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1174180/chart-data.json",
+              "prevRank": 17
+            },
+            {
+              "rank": 17,
+              "name": "Cyberpunk 2077",
+              "gameId": "1091500",
+              "playersOnline": 68876,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1091500/chart-data.json",
+              "prevRank": 18
+            },
+            {
+              "rank": 18,
+              "name": "Limbus Company",
+              "gameId": "1973530",
+              "playersOnline": 58371,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1973530/chart-data.json",
+              "prevRank": 16
+            },
+            {
+              "rank": 19,
+              "name": "TBH: Task Bar Hero",
+              "gameId": "3678970",
+              "playersOnline": 56592,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/3678970/chart-data.json",
+              "prevRank": 19
+            },
+            {
+              "rank": 20,
+              "name": "Dead by Daylight",
+              "gameId": "381210",
+              "playersOnline": 55917,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/381210/chart-data.json",
+              "prevRank": 22
+            },
+            {
+              "rank": 21,
+              "name": "Phantom Blade Zero",
+              "gameId": "4115450",
+              "playersOnline": 55497,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/4115450/chart-data.json",
+              "prevRank": 20
+            },
+            {
+              "rank": 22,
+              "name": "NARAKA: BLADEPOINT",
+              "gameId": "1203220",
+              "playersOnline": 55021,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1203220/chart-data.json",
+              "prevRank": 21
+            },
+            {
+              "rank": 23,
+              "name": "Overwatch®",
+              "gameId": "2357570",
+              "playersOnline": 52675,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/2357570/chart-data.json",
+              "prevRank": 23
+            }
+          ]
         }
       ]
     },
@@ -6400,220 +6400,6 @@
       "metricName": "日均同时在线",
       "metricUnit": "人",
       "days": [
-        {
-          "rankDate": "2026-12-12",
-          "sourceUrl": "https://steamcharts.com/top",
-          "sourceMethod": "读取各游戏 Steam Charts 图表 JSON，计算 UTC 当日 24 次观测的算术平均值，在固定样本内排序。",
-          "ranks": [
-            {
-              "rank": 1,
-              "name": "Counter-Strike 2",
-              "gameId": "730",
-              "playersOnline": 870875,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/730/chart-data.json",
-              "prevRank": 1
-            },
-            {
-              "rank": 2,
-              "name": "Dota 2",
-              "gameId": "570",
-              "playersOnline": 637851.6,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/570/chart-data.json",
-              "prevRank": 2
-            },
-            {
-              "rank": 3,
-              "name": "PUBG: BATTLEGROUNDS",
-              "gameId": "578080",
-              "playersOnline": 386069.9,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/578080/chart-data.json",
-              "prevRank": 3
-            },
-            {
-              "rank": 4,
-              "name": "Bongo Cat",
-              "gameId": "3419430",
-              "playersOnline": 193224.5,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/3419430/chart-data.json",
-              "prevRank": 4
-            },
-            {
-              "rank": 5,
-              "name": "Apex Legends™",
-              "gameId": "1172470",
-              "playersOnline": 107343.4,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1172470/chart-data.json",
-              "prevRank": 6
-            },
-            {
-              "rank": 6,
-              "name": "Team Fortress 2",
-              "gameId": "440",
-              "playersOnline": 102462.5,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/440/chart-data.json",
-              "prevRank": 5
-            },
-            {
-              "rank": 7,
-              "name": "Rust",
-              "gameId": "252490",
-              "playersOnline": 96791.7,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/252490/chart-data.json",
-              "prevRank": 8
-            },
-            {
-              "rank": 8,
-              "name": "Warframe",
-              "gameId": "230410",
-              "playersOnline": 89531.7,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/230410/chart-data.json",
-              "prevRank": 7
-            },
-            {
-              "rank": 9,
-              "name": "Slay the Spire 2",
-              "gameId": "2868840",
-              "playersOnline": 76409.5,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/2868840/chart-data.json",
-              "prevRank": 9
-            },
-            {
-              "rank": 10,
-              "name": "Call of Duty®",
-              "gameId": "1938090",
-              "playersOnline": 73348,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1938090/chart-data.json",
-              "prevRank": 10
-            },
-            {
-              "rank": 11,
-              "name": "Grand Theft Auto V Enhanced",
-              "gameId": "3240220",
-              "playersOnline": 70639.9,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/3240220/chart-data.json",
-              "prevRank": 11
-            },
-            {
-              "rank": 12,
-              "name": "Cyberpunk 2077",
-              "gameId": "1091500",
-              "playersOnline": 60793.6,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1091500/chart-data.json",
-              "prevRank": 14
-            },
-            {
-              "rank": 13,
-              "name": "War Thunder",
-              "gameId": "236390",
-              "playersOnline": 59819.9,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/236390/chart-data.json",
-              "prevRank": 15
-            },
-            {
-              "rank": 14,
-              "name": "Red Dead Redemption 2",
-              "gameId": "1174180",
-              "playersOnline": 57959.4,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1174180/chart-data.json",
-              "prevRank": 17
-            },
-            {
-              "rank": 15,
-              "name": "Grand Theft Auto V Legacy",
-              "gameId": "271590",
-              "playersOnline": 54556.9,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/271590/chart-data.json",
-              "prevRank": 16
-            },
-            {
-              "rank": 16,
-              "name": "Limbus Company",
-              "gameId": "1973530",
-              "playersOnline": 52194.3,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1973530/chart-data.json",
-              "prevRank": 12
-            },
-            {
-              "rank": 17,
-              "name": "Delta Force",
-              "gameId": "2507950",
-              "playersOnline": 50353.5,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/2507950/chart-data.json",
-              "prevRank": 18
-            },
-            {
-              "rank": 18,
-              "name": "Overwatch®",
-              "gameId": "2357570",
-              "playersOnline": 50128.4,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/2357570/chart-data.json",
-              "prevRank": 19
-            },
-            {
-              "rank": 19,
-              "name": "Dead by Daylight",
-              "gameId": "381210",
-              "playersOnline": 47318.2,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/381210/chart-data.json",
-              "prevRank": 20
-            },
-            {
-              "rank": 20,
-              "name": "TBH: Task Bar Hero",
-              "gameId": "3678970",
-              "playersOnline": 46312.6,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/3678970/chart-data.json",
-              "prevRank": 13
-            },
-            {
-              "rank": 21,
-              "name": "Stardew Valley",
-              "gameId": "413150",
-              "playersOnline": 45842.8,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/413150/chart-data.json",
-              "prevRank": 21
-            },
-            {
-              "rank": 22,
-              "name": "Phantom Blade Zero",
-              "gameId": "4115450",
-              "playersOnline": 38283.8,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/4115450/chart-data.json",
-              "prevRank": 22
-            },
-            {
-              "rank": 23,
-              "name": "NARAKA: BLADEPOINT",
-              "gameId": "1203220",
-              "playersOnline": 22675.4,
-              "observationCount": 24,
-              "sourceUrl": "https://steamcharts.com/app/1203220/chart-data.json",
-              "prevRank": 23
-            }
-          ]
-        },
         {
           "rankDate": "2026-12-13",
           "sourceUrl": "https://steamcharts.com/top",
@@ -7892,6 +7678,220 @@
               "name": "NARAKA: BLADEPOINT",
               "gameId": "1203220",
               "playersOnline": 19421.2,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1203220/chart-data.json",
+              "prevRank": 23
+            }
+          ]
+        },
+        {
+          "rankDate": "2026-12-19",
+          "sourceUrl": "https://steamcharts.com/top",
+          "sourceMethod": "读取各游戏 Steam Charts 图表 JSON，计算 UTC 当日 24 次观测的算术平均值，在固定样本内排序。",
+          "ranks": [
+            {
+              "rank": 1,
+              "name": "Counter-Strike 2",
+              "gameId": "730",
+              "playersOnline": 897036.3,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/730/chart-data.json",
+              "prevRank": 1
+            },
+            {
+              "rank": 2,
+              "name": "Dota 2",
+              "gameId": "570",
+              "playersOnline": 609831.8,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/570/chart-data.json",
+              "prevRank": 2
+            },
+            {
+              "rank": 3,
+              "name": "PUBG: BATTLEGROUNDS",
+              "gameId": "578080",
+              "playersOnline": 384115.1,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/578080/chart-data.json",
+              "prevRank": 3
+            },
+            {
+              "rank": 4,
+              "name": "Bongo Cat",
+              "gameId": "3419430",
+              "playersOnline": 195058.5,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/3419430/chart-data.json",
+              "prevRank": 4
+            },
+            {
+              "rank": 5,
+              "name": "Team Fortress 2",
+              "gameId": "440",
+              "playersOnline": 110093.6,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/440/chart-data.json",
+              "prevRank": 5
+            },
+            {
+              "rank": 6,
+              "name": "Apex Legends™",
+              "gameId": "1172470",
+              "playersOnline": 105143.6,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1172470/chart-data.json",
+              "prevRank": 7
+            },
+            {
+              "rank": 7,
+              "name": "Rust",
+              "gameId": "252490",
+              "playersOnline": 101670.7,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/252490/chart-data.json",
+              "prevRank": 6
+            },
+            {
+              "rank": 8,
+              "name": "War Thunder",
+              "gameId": "236390",
+              "playersOnline": 81138.1,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/236390/chart-data.json",
+              "prevRank": 8
+            },
+            {
+              "rank": 9,
+              "name": "Slay the Spire 2",
+              "gameId": "2868840",
+              "playersOnline": 78865.9,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/2868840/chart-data.json",
+              "prevRank": 9
+            },
+            {
+              "rank": 10,
+              "name": "Call of Duty®",
+              "gameId": "1938090",
+              "playersOnline": 76515.8,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1938090/chart-data.json",
+              "prevRank": 11
+            },
+            {
+              "rank": 11,
+              "name": "Warframe",
+              "gameId": "230410",
+              "playersOnline": 75758.1,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/230410/chart-data.json",
+              "prevRank": 10
+            },
+            {
+              "rank": 12,
+              "name": "Grand Theft Auto V Enhanced",
+              "gameId": "3240220",
+              "playersOnline": 67077.2,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/3240220/chart-data.json",
+              "prevRank": 12
+            },
+            {
+              "rank": 13,
+              "name": "Stardew Valley",
+              "gameId": "413150",
+              "playersOnline": 61200.5,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/413150/chart-data.json",
+              "prevRank": 13
+            },
+            {
+              "rank": 14,
+              "name": "Cyberpunk 2077",
+              "gameId": "1091500",
+              "playersOnline": 53517.6,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1091500/chart-data.json",
+              "prevRank": 18
+            },
+            {
+              "rank": 15,
+              "name": "Grand Theft Auto V Legacy",
+              "gameId": "271590",
+              "playersOnline": 52501.8,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/271590/chart-data.json",
+              "prevRank": 14
+            },
+            {
+              "rank": 16,
+              "name": "Red Dead Redemption 2",
+              "gameId": "1174180",
+              "playersOnline": 51469.3,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1174180/chart-data.json",
+              "prevRank": 19
+            },
+            {
+              "rank": 17,
+              "name": "Delta Force",
+              "gameId": "2507950",
+              "playersOnline": 51294.3,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/2507950/chart-data.json",
+              "prevRank": 16
+            },
+            {
+              "rank": 18,
+              "name": "TBH: Task Bar Hero",
+              "gameId": "3678970",
+              "playersOnline": 48991.2,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/3678970/chart-data.json",
+              "prevRank": 15
+            },
+            {
+              "rank": 19,
+              "name": "Limbus Company",
+              "gameId": "1973530",
+              "playersOnline": 44979.7,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/1973530/chart-data.json",
+              "prevRank": 17
+            },
+            {
+              "rank": 20,
+              "name": "Overwatch®",
+              "gameId": "2357570",
+              "playersOnline": 44737.4,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/2357570/chart-data.json",
+              "prevRank": 20
+            },
+            {
+              "rank": 21,
+              "name": "Dead by Daylight",
+              "gameId": "381210",
+              "playersOnline": 43559.4,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/381210/chart-data.json",
+              "prevRank": 21
+            },
+            {
+              "rank": 22,
+              "name": "Phantom Blade Zero",
+              "gameId": "4115450",
+              "playersOnline": 30469.9,
+              "observationCount": 24,
+              "sourceUrl": "https://steamcharts.com/app/4115450/chart-data.json",
+              "prevRank": 22
+            },
+            {
+              "rank": 23,
+              "name": "NARAKA: BLADEPOINT",
+              "gameId": "1203220",
+              "playersOnline": 23317.9,
               "observationCount": 24,
               "sourceUrl": "https://steamcharts.com/app/1203220/chart-data.json",
               "prevRank": 23
